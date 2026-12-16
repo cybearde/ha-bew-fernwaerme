@@ -1,0 +1,13 @@
+{
+  "domain": "bew_fernwaerme",
+  "name": "BEW Fernwärme",
+  "codeowners": ["@cybearde"],
+  "config_flow": true,
+  "dependencies": ["frontend"],
+  "documentation": "https://github.com/cybearde/ha-bew-fernwaerme",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/cybearde/ha-bew-fernwaerme/issues",
+  "requirements": [],
+  "version": "1.4.0"
+}

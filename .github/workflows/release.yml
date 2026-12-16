@@ -1,0 +1,26 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Verify tag and build manual installation archive
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: python3 tests/package_release.py
+      - name: Publish tagged version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$RELEASE_TAG" bew_fernwaerme.zip --verify-tag \
+            --title "BEW Fernwärme $RELEASE_TAG" --notes-file docs/release.md

@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "BEW Fernwärme",
+        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer](https://kundenportal.bew.berlin/Datentransfer/) kopieren.",
+        "data": {
+          "api_key": "API-Schlüssel"
+        }
+      },
+      "reauth_confirm": {
+        "title": "BEW Fernwärme",
+        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer](https://kundenportal.bew.berlin/Datentransfer/) kopieren.",
+        "data": {
+          "api_key": "API-Schlüssel"
+        }
+      },
+      "reconfigure": {
+        "title": "BEW Fernwärme",
+        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer](https://kundenportal.bew.berlin/Datentransfer/) kopieren.",
+        "data": {
+          "api_key": "API-Schlüssel"
+        }
+      },
+      "station": {
+        "data": {
+          "station": "Stationsnummer"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "BEW nicht erreichbar. IP-Filter und Tageslimit prüfen.",
+      "invalid_auth": "Ungültiger oder abgelaufener Schlüssel.",
+      "no_meters": "Keine Zähler gefunden.",
+      "wrong_station": "Der Schlüssel gehört zu einer anderen Station."
+    },
+    "abort": {
+      "already_configured": "Station bereits eingerichtet.",
+      "reauth_successful": "Schlüssel aktualisiert.",
+      "reconfigure_successful": "Konfiguration aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Abruf und Zähler",
+        "data": {
+          "minutes": "Intervall in Minuten (5–1440)",
+          "heating": "Heizung",
+          "water": "Warmwasser"
+        },
+        "description": "Die Auswahl überschreibt die automatische Zuordnung für die Kostenberechnung. Jeden Zähler höchstens einmal auswählen."
+      }
+    },
+    "error": {
+      "ambiguous": "Ein Zähler wurde doppelt zugeordnet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "energy": {
+        "name": "Wärmemenge"
+      },
+      "power": {
+        "name": "Leistung"
+      },
+      "supply": {
+        "name": "Vorlauf"
+      },
+      "return": {
+        "name": "Rücklauf"
+      },
+      "flow": {
+        "name": "Durchfluss"
+      },
+      "volume": {
+        "name": "Volumen"
+      },
+      "time": {
+        "name": "Letzte Messung"
+      },
+      "today": {
+        "name": "Heute"
+      },
+      "summary": {
+        "name": "Fernwärme heute"
+      }
+    }
+  }
+}

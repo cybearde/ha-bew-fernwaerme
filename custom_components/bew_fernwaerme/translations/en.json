@@ -1,0 +1,90 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "BEW Fernwärme",
+        "description": "Copy your 128-character transfer key from [Meine BEW](https://kundenportal.bew.berlin/Datentransfer/).",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "BEW Fernwärme",
+        "description": "Copy your 128-character transfer key from [Meine BEW](https://kundenportal.bew.berlin/Datentransfer/).",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "reconfigure": {
+        "title": "BEW Fernwärme",
+        "description": "Copy your 128-character transfer key from [Meine BEW](https://kundenportal.bew.berlin/Datentransfer/).",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "station": {
+        "data": {
+          "station": "Station number"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach BEW. Check IP filter and quota.",
+      "invalid_auth": "Invalid or expired key.",
+      "no_meters": "No meters found.",
+      "wrong_station": "Key does not match this station."
+    },
+    "abort": {
+      "already_configured": "Station already configured.",
+      "reauth_successful": "Key updated.",
+      "reconfigure_successful": "Configuration updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling and meters",
+        "data": {
+          "minutes": "Interval in minutes (5–1440)",
+          "heating": "Heating",
+          "water": "Hot water"
+        },
+        "description": "Override automatic meter detection for cost estimates. Select each meter at most once."
+      }
+    },
+    "error": {
+      "ambiguous": "A meter has been selected twice."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "energy": {
+        "name": "Heat energy"
+      },
+      "power": {
+        "name": "Power"
+      },
+      "supply": {
+        "name": "Supply temperature"
+      },
+      "return": {
+        "name": "Return temperature"
+      },
+      "flow": {
+        "name": "Flow rate"
+      },
+      "volume": {
+        "name": "Volume"
+      },
+      "time": {
+        "name": "Last measurement"
+      },
+      "today": {
+        "name": "Today"
+      },
+      "summary": {
+        "name": "District heating today"
+      }
+    }
+  }
+}

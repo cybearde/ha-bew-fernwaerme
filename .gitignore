@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.log
+.env*
+*.jpg
+*.jpeg
+*.pem
+*.key
+.venv/
+node_modules/
+.storage/
+config/
+secrets.yaml
+coverage/
+test-results/
