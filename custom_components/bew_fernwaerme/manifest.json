@@ -3,7 +3,7 @@
   "name": "BEW Fernwärme",
   "codeowners": ["@cybearde"],
   "config_flow": true,
-  "dependencies": ["frontend"],
+  "dependencies": ["frontend", "http"],
   "documentation": "https://github.com/cybearde/ha-bew-fernwaerme",
   "integration_type": "hub",
   "iot_class": "cloud_polling",

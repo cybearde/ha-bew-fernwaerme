@@ -58,7 +58,10 @@ class BewFlow(config_entries.ConfigFlow, domain=DOMAIN):
                             reason="reauth_successful" if step == "reauth_confirm" else "reconfigure_successful",
                         )
                     errors["base"] = "wrong_station"
-        return self.async_show_form(step_id=step, data_schema=KEY_FORM, errors=errors)
+        return self.async_show_form(
+            step_id=step, data_schema=KEY_FORM, errors=errors,
+            description_placeholders={"portal_url": "https://kundenportal.bew.berlin/Datentransfer/"},
+        )
 
     def _data(self, station):
         return {"station": station, "api_key": self.key, "meters": self.stations[station]}

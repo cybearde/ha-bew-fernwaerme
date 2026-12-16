@@ -3,21 +3,21 @@
     "step": {
       "user": {
         "title": "BEW Fernwärme",
-        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer](https://kundenportal.bew.berlin/Datentransfer/) kopieren.",
+        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer]({portal_url}) kopieren.",
         "data": {
           "api_key": "API-Schlüssel"
         }
       },
       "reauth_confirm": {
         "title": "BEW Fernwärme",
-        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer](https://kundenportal.bew.berlin/Datentransfer/) kopieren.",
+        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer]({portal_url}) kopieren.",
         "data": {
           "api_key": "API-Schlüssel"
         }
       },
       "reconfigure": {
         "title": "BEW Fernwärme",
-        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer](https://kundenportal.bew.berlin/Datentransfer/) kopieren.",
+        "description": "Den 128-stelligen Transfer-Key unter [Meine BEW → Datentransfer]({portal_url}) kopieren.",
         "data": {
           "api_key": "API-Schlüssel"
         }
